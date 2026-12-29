@@ -1,4 +1,4 @@
-# Projects
+### Projects
 
 - [Fewrows](https://fewrows.com): Data ecosystem API
 - [Bencha](https://github.com/muredata/bencha): A benchmarking toolbox for query engines
